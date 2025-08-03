@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Case Details</title>
+</head>
+<body>
+    <h2>Case Details</h2>
+    <p><strong>Parties:</strong> {{ data.party_1 }} vs {{ data.party_2 }}</p>
+    <p><strong>Filing Date:</strong> {{ data.filing_date }}</p>
+    <p><strong>Next Hearing:</strong> {{ data.next_hearing_date }}</p>
+    <a href="{{ data.latest_order_pdf }}">Download Latest Order</a>
+    <br>
+    <a href="/">Go Back</a>
+</body>
+</html>
